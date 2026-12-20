@@ -196,3 +196,7 @@ Everything, in detail: **[docs/FEATURES.md](docs/FEATURES.md)**
 <sub>My friend code: <code>UAN-NQJXKXMKX2UBRRHH7EC6X2NEZJR3EHUSLVUCHPM4FOEOOHSOXQCA</code></sub>
 
 </div>
+
+## License
+
+[MIT](LICENSE)

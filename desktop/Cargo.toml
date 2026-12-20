@@ -2,6 +2,7 @@
 name = "uan"
 version = "1.9.52"
 description = "Peer-to-peer chat and file sharing"
+license = "MIT"
 edition = "2021"
 
 [lib]
